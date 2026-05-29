@@ -1,0 +1,24 @@
+{
+  "inbounds": [{
+    "port": 44548,
+    "protocol": "vless",
+    "settings": {
+      "clients": [{
+        "id": "af6d7a9a-2109-43e9-9281-5f34d04dcf76",
+        "flow": "xtls-rprx-vision"
+      }],
+      "decryption": "none"
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "security": "reality",
+      "realitySettings": {
+        "dest": "www.icloud.com:443",
+        "serverNames": ["www.icloud.com"],
+        "privateKey": "aLXk9xQRNezQCgK401tibOXYMf8nRyaFpn4qKzGml2w",
+        "shortIds": ["79ae"]
+      }
+    }
+  }],
+  "outbounds": [{"protocol": "freedom"}]
+}
